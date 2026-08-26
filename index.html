@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f8f9ff" />
+  <meta name="description" content="LEARNEX AI — Your intelligent learning companion." />
+  <title>LEARNEX AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="splash" class="splash" aria-label="Loading LEARNEX AI">
+    <img src="/splash-screen.png" alt="" />
+    <div class="splash-fallback">
+      <img src="/learnex-logo.png" alt="LEARNEX AI" />
+      <strong>LEARNEX AI</strong>
+      <span>Your intelligent learning companion</span>
+      <div class="loader"><i></i></div>
+      <b>Loading...</b>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar">
+      <div class="side-top">
+        <button id="closeSidebar" class="icon-btn close-side" aria-label="Close menu">×</button>
+        <div class="side-brand">
+          <img src="/learnex-logo.png" alt="" />
+          <div><b>LEARNEX</b><span>AI Learning</span></div>
+        </div>
+        <button id="newChatSide" class="new-chat"><span>＋</span> New Chat</button>
+      </div>
+      <div class="side-section">
+        <div class="side-label">RECENT CHATS</div>
+        <div id="historyList" class="history-list"></div>
+      </div>
+      <div class="side-bottom">
+        <div class="mini-status"><span></span> Gemini 3.6 Flash</div>
+        <button id="clearAll" class="side-action">Clear chat history</button>
+      </div>
+    </aside>
+
+    <div id="backdrop" class="backdrop"></div>
+
+    <main class="main">
+      <header class="topbar">
+        <button id="menuBtn" class="menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <div class="brand">
+          <img src="/learnex-logo.png" alt="LEARNEX AI logo" />
+          <div class="brand-copy">
+            <div class="brand-title">LEARNEX <em>AI</em> <span class="sparkle">✦</span></div>
+            <div class="tagline"><i></i> Your intelligent learning companion</div>
+          </div>
+        </div>
+        <button id="clearBtn" class="clear-btn"><span>✦</span> Clear Chat</button>
+      </header>
+
+      <section id="chat" class="chat">
+        <div class="hero-wrap" id="welcome">
+          <div class="welcome-copy">
+            <h1>What would<br>you like to<br><span>learn</span> today?</h1>
+            <p>Ask a question in English<br>or বাংলা. LEARNEX AI will<br>respond in the language you use.</p>
+            <div class="powered">✦ &nbsp; Powered by Next Gen AI</div>
+          </div>
+          <div class="hero-art">
+            <img src="/chat-background.png" alt="" />
+          </div>
+        </div>
+
+        <div id="suggestions" class="suggestions">
+          <button class="suggestion cyan" data-prompt="Explain fractions like I'm 12">√x <span>Explain fractions<br>like I'm 12</span><b>›</b></button>
+          <button class="suggestion purple" data-prompt="Explain photosynthesis simply">⌁ <span>Explain<br>photosynthesis</span><b>›</b></button>
+          <button class="suggestion blue" data-prompt="Explain this in বাংলা">অা <span>Ask in বাংলা</span><b>›</b></button>
+          <button class="suggestion pink" data-prompt="Explain neural networks in simple terms">🧠 <span>Explain neural<br>networks</span><b>›</b></button>
+        </div>
+
+        <div id="messages" class="messages"></div>
+        <div id="typing" class="typing hidden"><div class="avatar small"><img src="/learnex-logo.png" alt=""></div><div class="typing-card"><span></span><span></span><span></span></div></div>
+      </section>
+
+      <section class="input-area">
+        <div class="composer">
+          <button id="attachBtn" class="round-btn" aria-label="More options">＋</button>
+          <textarea id="input" rows="1" placeholder="Ask a question in English or বাংলা..." aria-label="Message LEARNEX AI"></textarea>
+          <button id="micBtn" class="mic-btn" aria-label="Voice input">⌕</button>
+          <button id="sendBtn" class="send-btn" aria-label="Send">➤</button>
+        </div>
+        <div class="disclaimer">LEARNEX AI can make mistakes. Check important information.</div>
+      </section>
+    </main>
+  </div>
+
+  <div id="moreMenu" class="more-menu">
+    <button id="menuNew"><span>＋</span><div><b>New Chat</b><small>Start a fresh conversation</small></div></button>
+    <button id="menuHistory"><span>◷</span><div><b>Chat History</b><small>Open your previous chats</small></div></button>
+    <hr>
+    <button id="menuClear"><span>⌫</span><div><b>Clear Current Chat</b><small>Remove messages from this chat</small></div></button>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
